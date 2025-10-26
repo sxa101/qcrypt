@@ -1,0 +1,65 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test files and keys
+*.qcrypt
+*.pub.json
+*.key.json
+test*.txt
+secret*.txt
+chacha*.txt
+final*.txt
+pwkey.*
+testkey.*
+signkey.*
+level*key.*
+kem*.json
+sign*.json
+alice.*
+bob.*
+charlie.*
+
+# Test directories
+/tmp/
+test_output/
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+*.exe
+
+# Documentation build
+/docs/_build/
+/docs/.doctrees/
+
+# Python (if any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+comprehensive_test.sh
+
+# System files
+.DS_Store
+Thumbs.db
